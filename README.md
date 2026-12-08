@@ -1,23 +1,27 @@
-### Hi there 👋
+Hi there, I'm Gopesh Sharma 👋
 
-I'm a developer passionate about building clean, practical software and learning new technologies.
+I am a Bachelor of Computer Applications (BCA) student at S.S. Jain Subodh P.G. College, Jaipur, focusing on building a strong foundation in C Programming and Web Development.
 
-- 🔭 **Currently working on:** [Project Name] — [brief one-line description]
-- 🌱 **Currently learning:** [Tech stack, language, or concept]
-- 👯 **Looking to collaborate on:** Open-source tools and web applications
-- 💬 **Ask me about:** [Your top 2–3 skills, e.g., Python, React, APIs]
-- 📫 **How to reach me:** [your.email@example.com] or [LinkedIn](https://linkedin.com)
-- ⚡ **Fun fact:** [Something short and memorable about you]
+My career goal is to become a skilled Software Developer and build practical, user-friendly applications. Driven by curiosity and a passion for coding, I actively explore core programming concepts, hands-on development, and modern web technologies.
 
----
+🚀 About Me
+• Pursuing BCA at S.S. Jain Subodh P.G. College, Jaipur
+• Currently focusing on C Programming and Web Development (HTML, CSS, JavaScript)
+• Exploring modern backend and developer tools like Appwrite and GitHub
+• Career Goal: To become a skilled Software Developer
+• Always eager to learn new skills, work on technical projects, and connect with fellow students and developers
 
-### 🛠️ Tech Stack
+🛠️ Tech Stack & Tools
+• Programming Languages: C
+• Web Development: HTML5, CSS3, JavaScript
+• Tools & Cloud: Git, GitHub, VS Code, Appwrite
 
-**Languages:** Python, JavaScript, TypeScript, SQL  
-**Frameworks & Tools:** React, Node.js, Git, Docker  
+📂 Featured Projects
+• Personal Portfolio Website: A responsive web page built using HTML & CSS
+• C Programming Practice: Core logic building and problem-solving programs
 
-### 📌 Featured Projects
+📫 Connect With Me
+• Email: gopeshsharma664@gmail.com
+• LinkedIn: Connect with me on LinkedIn
 
-- **[Project One](https://github.com):** A short summary of what it does and the problem it solves.
-- **[Project Two](https://github.com):** A short summary of what it does and the tech behind it.
-- 
+⭐️ Thanks for visiting my GitHub profile!
